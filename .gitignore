@@ -1,0 +1,22 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Playwright outputs, local authentication, and environment values
+.env
+.env.*
+!.env.example
+*.trace
+.playwright-mcp/
+.pytest_cache/
+
+.vscode/
+
+# Playwright default sample tests
+tests/example.spec.js
+tests/seed.spec.js

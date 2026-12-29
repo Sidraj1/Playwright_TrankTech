@@ -1,0 +1,604 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: 
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - text: "US:"
+            - link "+1 (413) 306-3072" [ref=e9] [cursor=pointer]:
+              - /url: tel:+14133063072
+      - link [ref=e11] [cursor=pointer]:
+        - /url: ""
+        - img "Trank Technologies" [ref=e12]
+      - generic [ref=e13]:
+        - link "Get a Free Quote" [ref=e15] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e16]:
+          - generic [ref=e17] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e18]: 
+            - generic [aria-hidden] [ref=e19]: 
+          - combobox [ref=e20]:
+            - option "India"
+            - option "USA"
+            - option "UAE"
+    - list [ref=e22]:
+      - listitem [ref=e23]:
+        - link "Verticals" [ref=e24] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e25] [cursor=pointer]: 
+      - listitem [ref=e26]:
+        - link "Technologies" [ref=e27] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e28] [cursor=pointer]: 
+      - listitem [ref=e29]:
+        - link "About us" [ref=e30] [cursor=pointer]:
+          - /url: about
+      - listitem [ref=e31]:
+        - link "Blog" [ref=e32] [cursor=pointer]:
+          - /url: blog/
+      - listitem [ref=e33]:
+        - link "Contact us" [ref=e34] [cursor=pointer]:
+          - /url: contact-us
+      - listitem [ref=e35]:
+        - link "Portfolio" [ref=e36] [cursor=pointer]:
+          - /url: portfolio
+    - option "Choose a Service" [selected]
+    - option "Web Development"
+    - option "App Development"
+    - option "UI / UX Design"
+    - option "Graphic Design"
+    - option "Digital Marketing"
+    - option "Others"
+  - generic [ref=e38]:
+    - generic [ref=e39]:
+      - generic [ref=e40]: 🚀 Artificial Intelligence Solutions
+      - heading "We Build Smart IT & AI Software Solutions for Future Ideas" [level=1] [ref=e41]
+      - paragraph [ref=e42]: A powerful idea becomes impactful when supported with the right technology, intelligence, and execution. We help transform early-stage concepts into scalable AI-powered digital products.
+      - paragraph [ref=e43]: From AI automation systems to intelligent web platforms and mobile apps, our team builds solutions that combine innovation, data, and design thinking.
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "⚡ AI Automation" [level=3] [ref=e46]
+          - paragraph [ref=e47]: Automate workflows using smart AI systems.
+        - generic [ref=e48]:
+          - heading "📊 Data Intelligence" [level=3] [ref=e49]
+          - paragraph [ref=e50]: Transform raw data into business insights.
+        - generic [ref=e51]:
+          - heading "🌐 Digital Products" [level=3] [ref=e52]
+          - paragraph [ref=e53]: Build scalable web & mobile platforms.
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - img "Top Application Developers" [ref=e56]
+        - generic [ref=e57]:
+          - heading "AI Powered Innovation" [level=3] [ref=e58]
+          - paragraph [ref=e59]: Turning ideas into intelligent solutions
+      - link "Explore Solutions" [ref=e60] [cursor=pointer]:
+        - /url: web-development-company
+  - generic [ref=e64]:
+    - generic [ref=e65]:
+      - img "Idea" [ref=e66]
+      - paragraph [ref=e68]: A change-making idea is just a proper resource away from becoming a universal innovation.
+    - generic [ref=e69]:
+      - heading "We Offer IT and Software Solutions for Great Ideas" [level=1] [ref=e70]
+      - paragraph [ref=e71]: A change-making idea is just a proper resource away from becoming a universal innovation. But most concepts fail to surpass the intuitive zone before even coming on a practical foreground due to an unfortunate lack of funding, functional roadmap, technical expertise, and other prominent resources.
+      - paragraph [ref=e72]:
+        - text: We back your creative business ideas with all possible assets required for substantial enterprise development. Our idea of progressive brand development revolves around collective support that entails end-to-end solutions and financial aid for constructive concepts. Aside from
+        - link "mobile app development" [ref=e73] [cursor=pointer]:
+          - /url: mobile-app-development-company
+        - text: and online brand building, we also offer financial assistance for projects that can flourish into profitable ventures.
+      - paragraph [ref=e74]: Being in the industry for over 12 years has made us believe in promising ideas with an unconventional appeal. A strong will to support inventive and worthwhile ideas is driven by our auspicious experience in the business realm. We promptly encourage you to expand your instinctive horizons and present the concepts that can result in evolving transformations.
+  - generic [ref=e75]:
+    - generic [ref=e76]:
+      - heading "Bringing Ideas & Excellence Together" [level=2] [ref=e77]
+      - generic [ref=e78]:
+        - generic [ref=e80]:
+          - heading "Who We Are" [level=4] [ref=e81]
+          - paragraph [ref=e82]: We are a leading IT and Software Solutions company that caters to rising ventures from various business territories become future-ready with the right technology stack.
+        - generic [ref=e84]:
+          - heading "Why Choose Us" [level=4] [ref=e85]
+          - paragraph [ref=e86]: We endeavor to deliver quality & credibility while customizing our budget-friendly mobile app development services for eCommerce, eLearning, and custom enterprise development.
+        - generic [ref=e88]:
+          - heading "Areas of Expertise" [level=4] [ref=e89]
+          - paragraph [ref=e90]: All-encompassing mobile app development & marketing, eCommerce development, eLearning development, social media management, PPC advertising, and in-house sales management.
+    - heading "We Help You Explore the Maximum Potential of Your Business." [level=4] [ref=e93]
+  - generic [ref=e95]:
+    - heading "What We Offer" [level=3] [ref=e97]
+    - generic [ref=e98]:
+      - button "Previous" [ref=e99] [cursor=pointer]: Previous
+      - generic [ref=e101]:
+        - generic [ref=e103]:
+          - img "Mobile App Development"
+          - generic [ref=e104]:
+            - heading "Mobile App Development" [level=3] [ref=e105]
+            - paragraph [ref=e106]: We can help you redefine the digitalization of your business with a smoothly running mobile application that exhibits the best features of your products and services. If you wish to cater to your customers with an extreme level of accessibility and convenience, then you can look up to our app development solutions for building a full-fledged mobile application.
+            - paragraph [ref=e107]: No matter how complex the business methodology is, we can assist you in developing a mobile application with an impeccable layout and user-friendly navigation. Our app development solutions encompass IOS app development, android app development, hybrid development, and cross-platform development. Aside from development and designing, we can also customize your mobile app for play store optimization.
+        - generic [ref=e110]:
+          - heading [level=3] [ref=e111]: E-Commerce Development
+          - paragraph [ref=e112]:
+            - text: The retail industry has taken a giant leap after the incredible success of Amazon and many other shopping platforms around the world. Industrial surveys explain that the eCommerce domain accounts for more than 13% of the total global retail purchase. At present, more than 2 billion worldwide users actively shop online which is the most efficient reason why you need to consider
+            - link [ref=e113] [cursor=pointer]:
+              - /url: ecommerce-web-development-company
+              - text: eCommerce development
+            - text: "& marketing for your business."
+          - paragraph [ref=e114]: Our team of specializing designers and developers can assist your growing enterprise in a tailored digital transformation that tends to expected results. We are a leading eCommerce development company that offers integrated solutions for up-and-coming businesses and start-ups. Our eCommerce store development and marketing solutions are entirely scalable and we cater to manufacturers, suppliers, & retail enterprises.
+        - generic [ref=e117]:
+          - heading [level=3] [ref=e118]: E-Learning Development
+          - paragraph [ref=e119]: The education arena is going through a ginormous change with constant shutdowns coming in the way of effective learning. Major institutions and individual educators are shifting towards digital channels to optimize undisrupted reach. Therefore, it is the most befitting time to embrace academic adaptation in the form of a full-fledged eLearning platform.
+          - paragraph [ref=e120]: We provide eLearning app design, development, & marketing services to craft a unified learning curve for nationwide students. With an advanced and fully customized eLearning platform integration, our technical and creative teams strive to sustain an unwavering educational experience for millions of learners across India. Our eLearning services cover live classes, chat/quiz systems, online assessment, and much more.
+      - button "Next" [ref=e121] [cursor=pointer]: Next
+  - generic [ref=e123]:
+    - heading "Ethics that Account for Our Credibility" [level=2] [ref=e124]
+    - generic [ref=e125]:
+      - generic [ref=e126]:
+        - img "Trank Technologies"
+      - generic:
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - heading "Prolonged Partnership" [level=4] [ref=e138]
+            - paragraph [ref=e139]: We intend to develop a lasting collaboration with our clients and provide consistent assistance for a smoothly running business website.
+          - img "Prolonged Partnership" [ref=e141]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - heading "Client Satisfaction" [level=4] [ref=e148]
+            - paragraph [ref=e149]: When you are in the IT sector, the improvisation must go on! Our team of experts doesn’t stop working on their part till we get that confirmatory ‘YES’ from our clients.
+          - img "Client Satisfaction" [ref=e151]
+        - generic [ref=e155]:
+          - img "Well-Researched Solutions" [ref=e157]
+          - generic [ref=e158]:
+            - heading "Well-Researched Solutions" [level=4] [ref=e159]
+            - paragraph [ref=e160]: Research is the most essential aspect of our IT services. We ensure to implement business-specific research while designing a strategy for our clients.
+        - generic [ref=e165]:
+          - img "Execution By Professionals" [ref=e167]
+          - generic [ref=e168]:
+            - heading "Execution By Professionals" [level=4] [ref=e169]
+            - paragraph [ref=e170]: Every team member of Trank Technologies is a trained professional with a profound familiarity with the latest market trends and technical tools for business development.
+        - generic [ref=e175]:
+          - img "Budget-Friendly Services" [ref=e177]
+          - generic [ref=e178]:
+            - heading "Budget-Friendly Services" [level=4] [ref=e179]
+            - paragraph [ref=e180]: The exorbitant marketing budget can be very intimidating even for new startups. Our services assure quality and stay within the fixed criteria of your budget.
+  - generic [ref=e182]:
+    - generic [ref=e183]:
+      - generic [ref=e184]:
+        - paragraph [ref=e185]: 14+ years
+        - paragraph [ref=e186]: Experience
+      - generic [ref=e187]:
+        - paragraph [ref=e188]: 100+
+        - paragraph [ref=e189]: Team Members
+      - generic [ref=e190]:
+        - paragraph [ref=e191]: 650+
+        - paragraph [ref=e192]: Happy Clients
+      - generic [ref=e193]:
+        - paragraph [ref=e194]: 99%
+        - paragraph [ref=e195]: Client Retention
+      - generic [ref=e196]:
+        - paragraph [ref=e197]: 700+
+        - paragraph [ref=e198]: Projects
+    - generic [ref=e199]:
+      - generic [ref=e201]:
+        - heading "Web & App Development Services for Guaranteed Results" [level=4] [ref=e202]
+        - list [ref=e203]:
+          - listitem [ref=e204]:
+            - generic [ref=e205]: "01"
+            - generic [ref=e206]:
+              - heading "Industry-Related Research & Tool Selection" [level=5] [ref=e207]
+              - paragraph [ref=e208]: Concept, Development, & Deployment
+          - listitem [ref=e209]:
+            - generic [ref=e210]: "02"
+            - generic [ref=e211]:
+              - heading "Technical Strategies for 100% Quality Assurance" [level=5] [ref=e212]
+              - paragraph [ref=e213]: A/B Testing & Manual Checks
+      - generic [ref=e214]:
+        - heading "One-Time Collaboration that Goes A Long Way" [level=3] [ref=e215]
+        - paragraph [ref=e216]: "Trank Technologies is one of the best web and mobile app development companies where we create and curate everything for your business from the very beginning. We design and build custom web and mobile app development services based on the data we extract from the profound market assessment we perform on your business. We have proficient web designers and app developers who can integrate the best possible solutions for growing your business online. Our team of professionals include:"
+        - generic [ref=e217]:
+          - img "Our Progress"
+          - list [ref=e218]:
+            - listitem [ref=e219]: Creative writers who can convey your message to the right group of audience.
+            - listitem [ref=e220]: UI/UX designers for building highly accessible layouts of your website and mobile apps.
+            - listitem [ref=e221]: Competent developers who are familiar with different CMS systems and the latest frameworks.
+            - listitem [ref=e222]: Graphic designers for building the identity of your brand in the form of catchy logos and banners.
+  - generic [ref=e224]:
+    - heading "Our Working Process" [level=2] [ref=e225]
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - generic [ref=e229]: Step-01
+          - img "Idea & Conceptualization"
+        - paragraph [ref=e230]: Idea & Conceptualization
+      - generic [ref=e231]:
+        - generic [ref=e232]:
+          - generic [ref=e233]: Step-02
+          - img "Technology Assessment"
+        - paragraph [ref=e234]: Technology Assessment
+      - generic [ref=e235]:
+        - generic [ref=e236]:
+          - generic [ref=e237]: Step-03
+          - img "Development"
+        - paragraph [ref=e238]: Development
+      - generic [ref=e239]:
+        - generic [ref=e240]:
+          - generic [ref=e241]: Step-04
+          - img "Deployment & Support"
+        - paragraph [ref=e242]: Deployment & Support
+  - generic [ref=e243]:
+    - generic [ref=e246]:
+      - generic [ref=e247]:
+        - img "Bulb"
+      - heading "We've got an entire team ready for a futuristic marketplace!" [level=4] [ref=e248]
+      - paragraph [ref=e249]: Learn more about your soon-to-become technology and marketing partners.
+      - link "Know More" [ref=e250] [cursor=pointer]:
+        - /url: about
+    - generic [ref=e253]:
+      - generic [ref=e254]:
+        - img "Bulb"
+      - heading "Your idea is just one discussion away from your customers!" [level=4] [ref=e255]
+      - paragraph [ref=e256]: Get in touch with our project management team now to discuss your ventures thoroughly.
+      - link "Get in Touch" [ref=e257] [cursor=pointer]:
+        - /url: contact-us
+  - generic [ref=e259]:
+    - heading "Testimonials" [level=3] [ref=e260]
+    - generic [ref=e261]:
+      - button "Previous" [ref=e262] [cursor=pointer]: Previous
+      - generic [ref=e264]:
+        - generic [ref=e266]:
+          - text: 
+          - paragraph [ref=e267]: Undoubtedly, the most supportive team of professionals for website and mobile app development. Whenever it comes to post-development help, they are never out of reach.
+          - heading [level=4] [ref=e268]: Sana Khalid
+        - generic [ref=e271]:
+          - text: 
+          - paragraph [ref=e272]: The SEO team at Trank Technologies is very professional. They provide a monthly site audit report to update you about the frequent growth rate of your website.
+          - heading [level=4] [ref=e273]: Piyali Rudra
+        - generic [ref=e276]:
+          - text: 
+          - paragraph [ref=e277]: Finally, there is an IT company I can always trust for designing, development, and online marketing without being worried about exceeding the budget.
+          - heading [level=4] [ref=e278]: Vaibhav Rajvanshi
+        - generic [ref=e281]:
+          - text: 
+          - paragraph [ref=e282]: I got my website designed by their creative team. I must say that I am very impressed by the determination and efforts they ensure to put in your projects.
+          - heading [level=4] [ref=e693]: Hitesh Gupta
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - text: 
+            - paragraph [ref=e287]: I was hesitant about taking my business online, but Trank Technologies took care of everything from website designing and development to SEO and social media.
+            - heading "Shweta Bhagat" [level=4] [ref=e288]
+          - img "Shweta Bhagat" [ref=e695]
+        - generic [ref=e290]:
+          - generic [ref=e291]:
+            - text: 
+            - paragraph [ref=e292]: Thanks to the amazing development team, I now operate my business through a mobile application and it saves a lot of my time.
+            - heading "Aravind Malik" [level=4] [ref=e293]
+          - img "Aravind Malik" [ref=e696]
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - text: 
+            - paragraph [ref=e297]: Undoubtedly, the most supportive team of professionals for website and mobile app development. Whenever it comes to post-development help, they are never out of reach.
+            - heading "Sana Khalid" [level=4] [ref=e697]
+          - img "Sana Khalid" [ref=e698]
+        - generic [ref=e301]:
+          - text: 
+          - paragraph [ref=e302]: The SEO team at Trank Technologies is very professional. They provide a monthly site audit report to update you about the frequent growth rate of your website.
+          - heading [level=4] [ref=e303]: Piyali Rudra
+        - generic [ref=e306]:
+          - text: 
+          - paragraph [ref=e307]: Finally, there is an IT company I can always trust for designing, development, and online marketing without being worried about exceeding the budget.
+          - heading [level=4] [ref=e308]: Vaibhav Rajvanshi
+        - generic [ref=e311]:
+          - text: 
+          - paragraph [ref=e312]: I got my website designed by their creative team. I must say that I am very impressed by the determination and efforts they ensure to put in your projects.
+          - heading [level=4] [ref=e313]: Hitesh Gupta
+        - generic [ref=e316]:
+          - text: 
+          - paragraph [ref=e317]: I was hesitant about taking my business online, but Trank Technologies took care of everything from website designing and development to SEO and social media.
+          - heading [level=4] [ref=e318]: Shweta Bhagat
+        - generic [ref=e321]:
+          - text: 
+          - paragraph [ref=e322]: Thanks to the amazing development team, I now operate my business through a mobile application and it saves a lot of my time.
+          - heading [level=4] [ref=e323]: Aravind Malik
+        - generic [ref=e326]:
+          - text: 
+          - paragraph [ref=e327]: Undoubtedly, the most supportive team of professionals for website and mobile app development. Whenever it comes to post-development help, they are never out of reach.
+          - heading [level=4] [ref=e328]: Sana Khalid
+        - generic [ref=e331]:
+          - text: 
+          - paragraph [ref=e332]: The SEO team at Trank Technologies is very professional. They provide a monthly site audit report to update you about the frequent growth rate of your website.
+          - heading [level=4] [ref=e333]: Piyali Rudra
+        - generic [ref=e336]:
+          - text: 
+          - paragraph [ref=e337]: Finally, there is an IT company I can always trust for designing, development, and online marketing without being worried about exceeding the budget.
+          - heading [level=4] [ref=e338]: Vaibhav Rajvanshi
+        - generic [ref=e341]:
+          - text: 
+          - paragraph [ref=e342]: I got my website designed by their creative team. I must say that I am very impressed by the determination and efforts they ensure to put in your projects.
+          - heading [level=4] [ref=e343]: Hitesh Gupta
+      - button "Next" [ref=e345] [cursor=pointer]: Next
+  - generic [ref=e350]:
+    - generic [ref=e351]:
+      - generic [ref=e352]:
+        - heading "Market Research" [level=4] [ref=e366]
+        - heading "Financial Planning" [level=4] [ref=e375]
+      - generic [ref=e376]:
+        - heading "Roadmap Development" [level=4] [ref=e393]
+        - heading "Customer Engagement" [level=4] [ref=e405]
+    - generic [ref=e406]:
+      - heading "Research, Planning, & Results" [level=3] [ref=e407]
+      - paragraph [ref=e408]: Every project begins with complete market research that we use to evaluate the ongoing business trends, potential competitors, and customers’ requirements. It helps us build an effective plan for your ventures. We apply these details to create a financial plan and estimated ROI rate that further leads to roadmap establishment for your campaign.
+      - paragraph [ref=e409]: Everything takes place according to this roadmap and meanwhile, our digital marketing team handles the customer engagement on Google and social networking platforms. We acknowledge that every idea needs visionary and guidance to proliferate into something big and meaningful. At Trank Technologies, we harbor optimism and a practical approach that can take your business to new heights. You just need to invest your trust in us, and we will contemplate the gratitude with boosted ROI.
+  - generic [ref=e411]:
+    - heading "Technologies We Use" [level=3] [ref=e412]
+    - generic [ref=e413]:
+      - generic [ref=e414]:
+        - img "Android"
+      - generic [ref=e415]:
+        - img "Angular"
+      - generic [ref=e416]:
+        - img "iOS"
+      - generic [ref=e417]:
+        - img "Flutter"
+      - generic [ref=e418]:
+        - img "Magento"
+      - generic [ref=e419]:
+        - img "Wordpress"
+      - generic [ref=e420]:
+        - img "Mongo"
+      - generic [ref=e421]:
+        - img "My Sql"
+      - generic [ref=e422]:
+        - img "Node"
+      - generic [ref=e423]:
+        - img "Nodejs"
+      - generic [ref=e424]:
+        - img "Php"
+      - generic [ref=e425]:
+        - img "Open Cart"
+      - generic [ref=e426]:
+        - img "React"
+      - generic [ref=e427]:
+        - img "Prestashop"
+      - generic [ref=e429] [cursor=pointer]:
+        - text: See more
+        - generic [ref=e430]: ↓
+  - generic [ref=e432]:
+    - generic [ref=e433]:
+      - heading "Latest Insights" [level=2] [ref=e434]
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - generic [ref=e437]: 16-May
+          - generic [ref=e439]:
+            - heading [level=4] [ref=e440]:
+              - 'link "UI UX Design Cost: Budgeting & Key Factors" [ref=e441] [cursor=pointer]':
+                - /url: blog/ui-ux-design-cost-budgeting-key-factors/
+            - paragraph [ref=e442]:
+              - text: Digital-first products require UI (user interface) and UX (user experience) design services that are not just a part of product development; they are necessary. Effective UI UX design services
+              - link "Read More" [ref=e444] [cursor=pointer]:
+                - /url: blog/ui-ux-design-cost-budgeting-key-factors/
+        - generic [ref=e445]:
+          - generic [ref=e446]: 15-May
+          - generic [ref=e448]:
+            - heading [level=4] [ref=e449]:
+              - link "10 Ways to Drive Organic Traffic to an eCommerce Website" [ref=e450] [cursor=pointer]:
+                - /url: blog/10-ways-to-drive-organic-traffic-to-ecommerce-website/
+            - paragraph [ref=e451]: Before anyone can shop your online store or avail themselves of your services, they have to be able to find it. According to studies, approximately 21% of business owners encounter low site traffic as thei...
+            - link "Read More" [ref=e452] [cursor=pointer]:
+              - /url: blog/10-ways-to-drive-organic-traffic-to-ecommerce-website/
+        - link "View All →" [ref=e454] [cursor=pointer]:
+          - /url: blog/
+    - generic [ref=e456]:
+      - img "Newsletter" [ref=e457]
+      - heading "Subscribe Now" [level=3] [ref=e458]
+      - paragraph [ref=e459]: Get the latest updates and feeds on Web Development, UI/UX Designing, Google Marketing, and Technology trends. Stay tuned with ongoing advancements in IT and Software Solutions.
+      - generic [ref=e460]:
+        - textbox "Enter Email Id" [required] [ref=e462]
+        - button "Subscribe" [ref=e463] [cursor=pointer]
+  - generic [ref=e465]:
+    - heading "Our Clients" [level=2] [ref=e466]
+    - generic [ref=e467]:
+      - img "Seyecs" [ref=e468]
+      - img "Fortune buddy" [ref=e469]
+      - img "TravXplorer" [ref=e470]
+      - img "Besten Tours" [ref=e471]
+      - img "ICS Coaching center" [ref=e472]
+      - img "Trading Gurukul" [ref=e473]
+      - img "Online Bauji" [ref=e474]
+      - img "Edqour" [ref=e475]
+      - img "Brick Wale" [ref=e476]
+      - img "Touch LCD House" [ref=e477]
+      - img "Cords Cable" [ref=e478]
+      - img "360 Home Decor" [ref=e479]
+      - img "Wings Pharma" [ref=e480]
+      - img "Dorsal Expoventure" [ref=e481]
+      - img "I.K.B.H Group" [ref=e482]
+      - img "BeMah" [ref=e483]
+      - img "Chocolate Platform" [ref=e484]
+      - img "Alshamin Consultant" [ref=e485]
+      - img "B-Town Dubai" [ref=e486]
+      - img "OffSeal" [ref=e487]
+      - img "IOD" [ref=e488]
+      - img "Foxer Lubricants" [ref=e489]
+      - img "Echo Sport" [ref=e490]
+  - contentinfo [ref=e491]:
+    - generic [ref=e493]:
+      - heading "Review Us" [level=3] [ref=e494]
+      - generic [ref=e497]:
+        - link [aria-hidden] [ref=e498] [cursor=pointer]:
+          - /url: https://develop4u.co/company/trank-technologies
+        - link [aria-hidden] [ref=e500] [cursor=pointer]:
+          - /url: https://selectedfirms.co/companies/ecommerce-development/india
+        - link [aria-hidden] [ref=e502] [cursor=pointer]:
+          - /url: https://wadline.com/web/us
+        - link [aria-hidden] [ref=e504] [cursor=pointer]:
+          - /url: https://www.semfirms.com/profile/trank-technologies/
+        - link [aria-hidden] [ref=e506] [cursor=pointer]:
+          - /url: https://topsoftwarecompanies.co/india/software-development/agencies/delhi
+        - link [aria-hidden] [ref=e708] [cursor=pointer]:
+          - /url: https://www.trustpilot.com/review/tranktechnologies.com
+        - link [aria-hidden] [ref=e710] [cursor=pointer]:
+          - /url: https://www.goodfirms.co/company/trank-technologies
+        - link [ref=e512] [cursor=pointer]:
+          - /url: https://clutch.co/profile/trank-technologies
+          - img "Clutch" [ref=e513]
+        - link [ref=e514] [cursor=pointer]:
+          - /url: https://techreviewer.co/companies/trank-technologies
+          - img "Tech Reviewer" [ref=e515]
+        - link [ref=e516] [cursor=pointer]:
+          - /url: https://develop4u.co/company/trank-technologies
+          - img "Develop4U" [ref=e517]
+        - link [ref=e712] [cursor=pointer]:
+          - /url: https://selectedfirms.co/companies/ecommerce-development/india
+          - img "Selected Firms" [ref=e713]
+        - link [ref=e714] [cursor=pointer]:
+          - /url: https://wadline.com/web/us
+          - img "Wadline" [ref=e715]
+        - link [aria-hidden] [ref=e522] [cursor=pointer]:
+          - /url: https://www.semfirms.com/profile/trank-technologies/
+        - link [aria-hidden] [ref=e524] [cursor=pointer]:
+          - /url: https://topsoftwarecompanies.co/india/software-development/agencies/delhi
+        - link [aria-hidden] [ref=e526] [cursor=pointer]:
+          - /url: https://www.trustpilot.com/review/tranktechnologies.com
+        - link [aria-hidden] [ref=e528] [cursor=pointer]:
+          - /url: https://www.goodfirms.co/company/trank-technologies
+        - link [aria-hidden] [ref=e530] [cursor=pointer]:
+          - /url: https://clutch.co/profile/trank-technologies
+        - link [aria-hidden] [ref=e532] [cursor=pointer]:
+          - /url: https://techreviewer.co/companies/trank-technologies
+        - link [aria-hidden] [ref=e534] [cursor=pointer]:
+          - /url: https://develop4u.co/company/trank-technologies
+        - link [aria-hidden] [ref=e536] [cursor=pointer]:
+          - /url: https://selectedfirms.co/companies/ecommerce-development/india
+        - link [aria-hidden] [ref=e538] [cursor=pointer]:
+          - /url: https://wadline.com/web/us
+        - link [aria-hidden] [ref=e540] [cursor=pointer]:
+          - /url: https://www.semfirms.com/profile/trank-technologies/
+        - link [aria-hidden] [ref=e542] [cursor=pointer]:
+          - /url: https://topsoftwarecompanies.co/india/software-development/agencies/delhi
+    - generic [ref=e544]:
+      - heading "Connect With Us" [level=4] [ref=e545]
+      - generic [ref=e546]:
+        - generic [ref=e547]:
+          - paragraph [ref=e553]: Get In Touch
+          - link "Get a Free Quote" [ref=e554] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e555]:
+          - paragraph [ref=e565]: Call Us
+          - link "+1 (413) 306-3072" [ref=e566] [cursor=pointer]:
+            - /url: tel:+14133063072
+        - generic [ref=e567]:
+          - paragraph [ref=e592]: Mail Us
+          - link "info@tranktechnologies.com" [ref=e593] [cursor=pointer]:
+            - /url: mailto:info@tranktechnologies.com
+        - generic [ref=e594]:
+          - paragraph [ref=e599]: Whatsapp Now
+          - link "+1 (646) 980-6873" [ref=e600] [cursor=pointer]:
+            - /url: https://api.whatsapp.com/send/?phone=+16469806873&text&type=phone_number&app_absent=0
+    - generic [ref=e602]:
+      - generic [ref=e603]:
+        - generic [ref=e604]:
+          - list [ref=e605]:
+            - listitem [ref=e606]:
+              - link "Web Development" [ref=e607] [cursor=pointer]:
+                - /url: web-development-company
+            - listitem [ref=e608]:
+              - link " CMS Website Development" [ref=e609] [cursor=pointer]:
+                - /url: cms-website-development-company
+            - listitem [ref=e610]:
+              - generic [ref=e613]:
+                - link " eCommerce Development" [ref=e615] [cursor=pointer]:
+                  - /url: ecommerce-web-development-company
+                - generic [aria-hidden] [ref=e617] [cursor=pointer]: 
+            - listitem [ref=e618]:
+              - link " Custom Web Portal Development" [ref=e619] [cursor=pointer]:
+                - /url: custom-web-portal-development-company
+          - list [ref=e620]:
+            - listitem [ref=e621]:
+              - link "UI UX Design" [ref=e622] [cursor=pointer]:
+                - /url: ui-ux-design-company
+            - listitem [ref=e623]:
+              - link " Mobile App Design" [ref=e624] [cursor=pointer]:
+                - /url: mobile-app-design-company
+            - listitem [ref=e625]:
+              - link " Responsive Web Design" [ref=e626] [cursor=pointer]:
+                - /url: responsive-web-design-company
+            - listitem [ref=e627]:
+              - link " Brand Identity Design" [ref=e628] [cursor=pointer]:
+                - /url: brand-identity-design-services-company
+        - list [ref=e630]:
+          - listitem [ref=e631]:
+            - link "App Development" [ref=e632] [cursor=pointer]:
+              - /url: app-development-company
+          - listitem [ref=e633]:
+            - link " iOS App Development" [ref=e634] [cursor=pointer]:
+              - /url: ios-mobile-app-development-company
+          - listitem [ref=e635]:
+            - generic [ref=e638]:
+              - link " Android App Development" [ref=e640] [cursor=pointer]:
+                - /url: android-mobile-app-development-company
+              - generic [aria-hidden] [ref=e642] [cursor=pointer]: 
+          - listitem [ref=e643]:
+            - link " Hybrid Mobile App Development" [ref=e644] [cursor=pointer]:
+              - /url: hybrid-mobile-app-development-company
+          - listitem [ref=e645]:
+            - link " Cross-Platform App Development" [ref=e646] [cursor=pointer]:
+              - /url: cross-platform-mobile-app-development-company
+          - listitem [ref=e647]:
+            - link " Progressive Web App Development" [ref=e648] [cursor=pointer]:
+              - /url: progressive-web-app-development-company
+        - list [ref=e650]:
+          - listitem [ref=e651]:
+            - link "Graphic Design" [ref=e652] [cursor=pointer]:
+              - /url: graphic-design-company
+          - listitem [ref=e653]:
+            - link " Logo Design" [ref=e654] [cursor=pointer]:
+              - /url: logo-design-company
+          - listitem [ref=e655]:
+            - link " Banner Design" [ref=e656] [cursor=pointer]:
+              - /url: banner-design-company
+          - listitem [ref=e657]:
+            - link " Packaging Design" [ref=e658] [cursor=pointer]:
+              - /url: packaging-design-company
+          - listitem [ref=e659]:
+            - link " Business cards Design" [ref=e660] [cursor=pointer]:
+              - /url: business-cards-design-company
+        - generic [ref=e661]:
+          - paragraph [ref=e662]: Follow Us
+          - list [ref=e664]:
+            - listitem [ref=e665]:
+              - link "Facebook" [ref=e666] [cursor=pointer]:
+                - /url: https://www.facebook.com/TrankTechnologies
+                - img "Facebook"
+            - listitem [ref=e667]:
+              - link "LinkedIn" [ref=e668] [cursor=pointer]:
+                - /url: https://in.linkedin.com/company/trank-technologies-official
+                - img "LinkedIn"
+            - listitem [ref=e669]:
+              - link "Instagram" [ref=e670] [cursor=pointer]:
+                - /url: https://www.instagram.com/tranktechnologies/
+                - img "Instagram"
+            - listitem [ref=e671]:
+              - link "Instagram" [ref=e672] [cursor=pointer]:
+                - /url: https://in.pinterest.com/tranktechnologies12/
+                - img "Instagram"
+            - listitem [ref=e673]:
+              - link "Twitter" [ref=e674] [cursor=pointer]:
+                - /url: https://twitter.com/tranktechno
+                - img "Twitter"
+            - listitem [ref=e675]:
+              - link "Youtube" [ref=e676] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCWu1Y-tfrXf-Utpaft830Cg
+                - img "Youtube"
+            - listitem [ref=e677]:
+              - link "Quora" [ref=e678] [cursor=pointer]:
+                - /url: https://www.quora.com/profile/Trank-Technologies-1
+                - img "Quora"
+      - generic [ref=e680]:
+        - paragraph [ref=e681]: © 2012-2026. All rights reserved.
+        - paragraph [ref=e682]:
+          - link "Careers" [ref=e683] [cursor=pointer]:
+            - /url: careers
+          - link "|Terms & Conditions" [ref=e684] [cursor=pointer]:
+            - /url: terms-and-conditions
+          - link "|Privacy Policy" [ref=e685] [cursor=pointer]:
+            - /url: privacy-policy
+          - link "|Refund and Cancellation Policy" [ref=e686] [cursor=pointer]:
+            - /url: refund-cancellation-policy
+    - link "" [ref=e688] [cursor=pointer]:
+      - /url: https://api.whatsapp.com/send/?phone=16469806873&text&type=phone_number&app_absent=0
